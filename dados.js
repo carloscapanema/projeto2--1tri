@@ -1,0 +1,20 @@
+const fs = require("fs");
+
+
+let produtos = [
+    { id: 1, nome: "Arroz", preco: 25.00, marca: "CCCCC", estoque: 50, codigo: "3847" },
+    { id: 2, nome: "Feijão", preco: 8.00, marca: "JJJJJ", estoque: 40, codigo: "8594" },
+    { id: 3, nome: "Macarrão", preco: 5.00, marca: "KKKKK", estoque: 60, codigo: "8573" },
+    { id: 4, nome: "Farinha", preco: 6.00, marca: "LLLLL", estoque: 30, codigo: "8364" },
+    { id: 5, nome: "Pão", preco: 10.00, marca: "OOOOO", estoque: 20, codigo: "2984" },
+    { id: 6, nome: "Café", preco: 15.00, marca: "PPPPP", estoque: 25, codigo: "9375" },
+    { id: 7, nome: "Sal", preco: 4.00, marca: "QQQQQ", estoque: 35, codigo: "1038" },
+    { id: 8, nome: "Óleo", preco: 7.00, marca: "TTTTT", estoque: 45, codigo: "9574" },
+    { id: 9, nome: "Bolacha", preco: 3.00, marca: "GGGGG", estoque: 50, codigo: "8793" },
+    { id: 10, nome: "Refrigerante", preco: 8.00, marca: "MMMMM", estoque: 30, codigo: "8365" }
+  ];
+  
+  fs.writeFileSync("produtos.json", JSON.stringify(produtos));
+  
+  
+  console.log("JSON de mercado criado!");
